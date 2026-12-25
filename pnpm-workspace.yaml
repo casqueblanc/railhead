@@ -26,15 +26,15 @@ catalog:
   capnweb-validate: 0.3.0
   # TypeScript 7 (tsgo): type checking runs on the native compiler. capnweb-validate ships its own
   # JS-based compiler for the `@validateRpc()` transform.
-  typescript: 7.0.2
+  typescript: 7.1.2
   # Not 8.x: the test transform has to stay on esbuild. Vite 8's Oxc does not lower the Stage-3
   # decorators capnweb-validate's `@validateRpc()` rewrites to (oxc-project/oxc#9170), so the raw
   # `@` reaches workerd and a suite importing a decorated class fails to load. Recorded by
   # Cloudflare OS at 1045d2e; re-verify before lifting the pin.
-  vite: 7.3.6
-  vite-plus: 1.0.0
+  vite: 7.3.8
+  vite-plus: 1.11.0
   # The 4.x line the Workers test pool supports (peer `^4.1.0`); the major moves with the pool.
-  vitest: 4.1.11
+  vitest: 4.1.12
   wrangler: 4.145.0
 
 overrides:
